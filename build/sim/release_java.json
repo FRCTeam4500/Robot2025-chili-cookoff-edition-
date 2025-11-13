@@ -1,0 +1,21 @@
+[
+  {
+    "type": "java",
+    "name": "jar (in project Robot2025)",
+    "extensions": [
+      {
+        "name": "Sim GUI",
+        "libName": "/Users/homeaccount/Downloads/ROBOTICS/Robot2025/build/jni/release/libhalsim_gui.dylib",
+        "defaultEnabled": false
+      },
+      {
+        "name": "Use Real DriverStation",
+        "libName": "/Users/homeaccount/Downloads/ROBOTICS/Robot2025/build/jni/release/libhalsim_ds_socket.dylib",
+        "defaultEnabled": true
+      }
+    ],
+    "environment": {},
+    "libraryDir": "/Users/homeaccount/Downloads/ROBOTICS/Robot2025/build/jni/release",
+    "mainClassName": "frc.robot.Main"
+  }
+]

@@ -1,1 +1,1 @@
-# Robot2025(chili cookoff edition)
+[![Build and Clean](https://github.com/FRCTeam4500/Robot2025/actions/workflows/clean-build.yml/badge.svg?branch=dev)](https://github.com/FRCTeam4500/Robot2025/actions/workflows/clean-build.yml?branch=dev)
